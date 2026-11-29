@@ -2,7 +2,7 @@
 
 A comprehensive e-commerce backend built with Express.js, TypeScript, and Supabase.
 
-## Features
+ Features
 
 - **Authentication System**: Register, login, profile management with JWT
 - **Product Management**: Full CRUD operations with advanced filtering
@@ -11,7 +11,7 @@ A comprehensive e-commerce backend built with Express.js, TypeScript, and Supaba
 - **Categories**: Organized product categorization
 - **Secure**: Row Level Security (RLS) policies on all database tables
 
-## Tech Stack
+ Tech Stack
 
 - **Runtime**: Node.js with TypeScript
 - **Framework**: Express.js
@@ -20,14 +20,14 @@ A comprehensive e-commerce backend built with Express.js, TypeScript, and Supaba
 - **Validation**: Zod
 - **Password Hashing**: bcryptjs
 
-## Getting Started
+ Getting Started
 
-### Prerequisites
+ Prerequisites
 
 - Node.js 18+ installed
 - Supabase account and project
-
-### Installation
+- 
+ Installation
 
 1. Install dependencies:
 ```bash
